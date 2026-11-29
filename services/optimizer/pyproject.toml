@@ -1,0 +1,14 @@
+[project]
+name = "carbonshift-optimizer"
+version = "0.1.0"
+description = "Constraint optimization for CarbonShift workload schedules"
+requires-python = ">=3.11"
+dependencies = ["ortools"]
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+]
