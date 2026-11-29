@@ -1,0 +1,12 @@
+{
+  "name": "carbonshift",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.6.3",
+  "scripts": {
+    "dev": "make dev",
+    "build": "pnpm --filter @carbonshift/web build",
+    "lint": "pnpm --filter @carbonshift/web lint",
+    "typecheck": "pnpm --filter @carbonshift/web exec tsc --noEmit"
+  }
+}
