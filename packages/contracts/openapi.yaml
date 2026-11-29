@@ -1,0 +1,99 @@
+openapi: 3.1.1
+info:
+  title: CarbonShift local research API
+  version: 0.1.0
+  description: API implemented by the local Go orchestration service. Run data is synthetic unless provenance explicitly says otherwise.
+servers:
+  - url: http://localhost:8080/api/v1
+paths:
+  /health:
+    get:
+      operationId: getHealth
+      responses:
+        "200": { description: API health and service identity }
+  /demo:
+    get:
+      operationId: getDemoScenario
+      responses:
+        "200": { description: Complete demonstration scenario }
+  /overview:
+    get:
+      operationId: getOverview
+      responses:
+        "200": { description: Scenario data used by the overview }
+  /regions:
+    get:
+      operationId: listRegions
+      responses:
+        "200": { description: Modeled regions and hourly profiles }
+  /workloads:
+    get:
+      operationId: listWorkloads
+      responses:
+        "200": { description: Scenario workloads }
+  /policies:
+    get:
+      operationId: listPolicies
+      responses:
+        "200": { description: Implemented Rust scheduling policies }
+  /simulations:
+    get:
+      operationId: listSimulations
+      responses:
+        "200": { description: Persisted local run records }
+    post:
+      operationId: createSimulation
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [policy, impact]
+              properties:
+                policy:
+                  {
+                    type: string,
+                    enum:
+                      [
+                        baseline,
+                        earliest_deadline,
+                        priority,
+                        load_balanced,
+                        carbon_temporal,
+                        carbon_spatial,
+                        carbon,
+                      ],
+                  }
+                impact: { type: string, enum: [carbon, water] }
+      responses:
+        "201": { description: Rust schedule and persisted run identifier }
+        "400": { description: Structured validation error }
+        "429": { description: Local engine concurrency limit reached }
+        "503": { description: Rust engine unavailable or failed }
+  /simulations/{id}:
+    get:
+      operationId: getSimulation
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+      responses:
+        "200": { description: Persisted simulation result }
+        "404": { description: Run not found }
+  /optimizations:
+    post:
+      operationId: createOptimization
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [impact]
+              properties:
+                impact: { type: string, enum: [carbon, water] }
+      responses:
+        "201":
+          { description: OR-Tools CP-SAT solution and persisted run identifier }
+        "400": { description: Structured validation error }
+        "429": { description: Local engine concurrency limit reached }
+        "503": { description: Optimizer unavailable or failed }
