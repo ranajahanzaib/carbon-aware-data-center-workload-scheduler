@@ -1,46 +1,30 @@
-## Contributing
+# Contributing
 
-We welcome contributions of all kinds to improve this project! Here's how you can get involved:
+Contributions are welcome, including bug reports, documentation improvements, and code changes. For larger changes, open an issue first so the scope and approach can be discussed.
 
-1. **Fork the Repository**: Start by forking the repository to your GitHub account.
+## Development setup
 
-2. **Clone Your Fork**: Clone the forked repository to your local machine:
+Install the tools listed in the [README](README.md), then run:
 
-   ```bash
-   git clone <repo_url>
-   cd repo_dir
-   ```
+```bash
+make setup
+make validate
+make lint
+make build
+```
 
-3. **Create a Branch**: Create a new branch for your feature or bug fix:
+The default fixture is synthetic and offline-ready. Do not commit local run artifacts, acquired datasets, API credentials, or other secrets. Data-source contributions should include provenance, license terms, units, transformations, and validation details.
 
-   ```bash
-   git checkout -b feature-name
-   ```
+## Pull requests
 
-4. **Make Changes**: Make your changes to the codebase. Be sure to follow existing code style and conventions.
+1. Create a branch from `main` and keep the change focused.
+2. Add or update tests for behavior changes.
+3. Run the relevant validation, lint, and build commands.
+4. Update documentation when behavior, data provenance, or limitations change.
+5. Open a pull request against `main` with a concise description, testing details, and any compatibility or data-impact notes.
 
-5. **Commit Changes**: Commit your changes with a clear and descriptive message:
+Please follow the [Code of Conduct](CODE_OF_CONDUCT.md). Maintainers review submissions and may request changes before merging.
 
-   ```bash
-   git commit -m "Add detailed description of the changes"
-   ```
+## Reporting issues
 
-6. **Push Changes**: Push your changes to your fork:
-
-   ```bash
-   git push origin feature-name
-   ```
-
-7. **Submit a Pull Request**: Open a pull request from your branch to the main repository's branch. Include a detailed description of your changes and the problem they solve.
-
-8. **Review and Feedback**: Participate in the review process. Make any requested changes, and your contribution will be merged!
-
-### Guidelines
-
-- Ensure your code follows the existing style and conventions.
-- Include tests for any new functionality or bug fixes.
-- Write clear, concise commit messages and pull request descriptions.
-
-### Issues
-
-Feel free to report bugs or suggest enhancements by creating an issue. Be sure to include detailed information about the problem and, if possible, steps to reproduce it.
+Use the repository's [bug report](https://github.com/ranajahanzaib/carbon-aware-data-center-workload-scheduler/issues/new?template=bug_report.md) or [feature request](https://github.com/ranajahanzaib/carbon-aware-data-center-workload-scheduler/issues/new?template=feature_request.md) form. Do not report security vulnerabilities in public issues; follow the [security policy](.github/SECURITY.md).
