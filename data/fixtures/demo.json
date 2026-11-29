@@ -1,0 +1,1457 @@
+{
+  "title": "CarbonShift deterministic synthetic scenario v1",
+  "provenance": "SYNTHETIC DEMONSTRATION. Regional profiles and workload demand were generated deterministically for software demonstration; they are not observed grid or facility data. Do not cite as empirical evidence.",
+  "horizon_hours": 48,
+  "regions": [
+    {
+      "id": "nordic-west",
+      "name": "Nordic West",
+      "latitude": 60.4,
+      "longitude": 5.3,
+      "cpu_cores": 16,
+      "gpu_units": 4,
+      "memory_gib": 96,
+      "pue": 1.16,
+      "profiles": [
+        {
+          "hour": 0,
+          "co2e_g_per_kwh": 91.6,
+          "water_l_per_kwh": 0.352,
+          "renewable_share": 0.869
+        },
+        {
+          "hour": 1,
+          "co2e_g_per_kwh": 90.0,
+          "water_l_per_kwh": 0.35,
+          "renewable_share": 0.871
+        },
+        {
+          "hour": 2,
+          "co2e_g_per_kwh": 91.6,
+          "water_l_per_kwh": 0.352,
+          "renewable_share": 0.869
+        },
+        {
+          "hour": 3,
+          "co2e_g_per_kwh": 96.4,
+          "water_l_per_kwh": 0.359,
+          "renewable_share": 0.862
+        },
+        {
+          "hour": 4,
+          "co2e_g_per_kwh": 103.9,
+          "water_l_per_kwh": 0.371,
+          "renewable_share": 0.852
+        },
+        {
+          "hour": 5,
+          "co2e_g_per_kwh": 113.8,
+          "water_l_per_kwh": 0.385,
+          "renewable_share": 0.838
+        },
+        {
+          "hour": 6,
+          "co2e_g_per_kwh": 125.2,
+          "water_l_per_kwh": 0.402,
+          "renewable_share": 0.821
+        },
+        {
+          "hour": 7,
+          "co2e_g_per_kwh": 137.5,
+          "water_l_per_kwh": 0.42,
+          "renewable_share": 0.804
+        },
+        {
+          "hour": 8,
+          "co2e_g_per_kwh": 149.8,
+          "water_l_per_kwh": 0.438,
+          "renewable_share": 0.786
+        },
+        {
+          "hour": 9,
+          "co2e_g_per_kwh": 161.2,
+          "water_l_per_kwh": 0.455,
+          "renewable_share": 0.77
+        },
+        {
+          "hour": 10,
+          "co2e_g_per_kwh": 171.1,
+          "water_l_per_kwh": 0.469,
+          "renewable_share": 0.756
+        },
+        {
+          "hour": 11,
+          "co2e_g_per_kwh": 178.6,
+          "water_l_per_kwh": 0.481,
+          "renewable_share": 0.745
+        },
+        {
+          "hour": 12,
+          "co2e_g_per_kwh": 183.4,
+          "water_l_per_kwh": 0.488,
+          "renewable_share": 0.738
+        },
+        {
+          "hour": 13,
+          "co2e_g_per_kwh": 185.0,
+          "water_l_per_kwh": 0.49,
+          "renewable_share": 0.736
+        },
+        {
+          "hour": 14,
+          "co2e_g_per_kwh": 183.4,
+          "water_l_per_kwh": 0.488,
+          "renewable_share": 0.738
+        },
+        {
+          "hour": 15,
+          "co2e_g_per_kwh": 178.6,
+          "water_l_per_kwh": 0.481,
+          "renewable_share": 0.745
+        },
+        {
+          "hour": 16,
+          "co2e_g_per_kwh": 171.1,
+          "water_l_per_kwh": 0.469,
+          "renewable_share": 0.756
+        },
+        {
+          "hour": 17,
+          "co2e_g_per_kwh": 161.2,
+          "water_l_per_kwh": 0.455,
+          "renewable_share": 0.77
+        },
+        {
+          "hour": 18,
+          "co2e_g_per_kwh": 149.8,
+          "water_l_per_kwh": 0.438,
+          "renewable_share": 0.786
+        },
+        {
+          "hour": 19,
+          "co2e_g_per_kwh": 137.5,
+          "water_l_per_kwh": 0.42,
+          "renewable_share": 0.804
+        },
+        {
+          "hour": 20,
+          "co2e_g_per_kwh": 125.2,
+          "water_l_per_kwh": 0.402,
+          "renewable_share": 0.821
+        },
+        {
+          "hour": 21,
+          "co2e_g_per_kwh": 113.8,
+          "water_l_per_kwh": 0.385,
+          "renewable_share": 0.837
+        },
+        {
+          "hour": 22,
+          "co2e_g_per_kwh": 103.9,
+          "water_l_per_kwh": 0.371,
+          "renewable_share": 0.852
+        },
+        {
+          "hour": 23,
+          "co2e_g_per_kwh": 96.4,
+          "water_l_per_kwh": 0.359,
+          "renewable_share": 0.862
+        },
+        {
+          "hour": 24,
+          "co2e_g_per_kwh": 113.6,
+          "water_l_per_kwh": 0.352,
+          "renewable_share": 0.838
+        },
+        {
+          "hour": 25,
+          "co2e_g_per_kwh": 112.0,
+          "water_l_per_kwh": 0.35,
+          "renewable_share": 0.84
+        },
+        {
+          "hour": 26,
+          "co2e_g_per_kwh": 113.6,
+          "water_l_per_kwh": 0.352,
+          "renewable_share": 0.838
+        },
+        {
+          "hour": 27,
+          "co2e_g_per_kwh": 118.4,
+          "water_l_per_kwh": 0.359,
+          "renewable_share": 0.831
+        },
+        {
+          "hour": 28,
+          "co2e_g_per_kwh": 125.9,
+          "water_l_per_kwh": 0.371,
+          "renewable_share": 0.82
+        },
+        {
+          "hour": 29,
+          "co2e_g_per_kwh": 135.8,
+          "water_l_per_kwh": 0.385,
+          "renewable_share": 0.806
+        },
+        {
+          "hour": 30,
+          "co2e_g_per_kwh": 147.2,
+          "water_l_per_kwh": 0.402,
+          "renewable_share": 0.79
+        },
+        {
+          "hour": 31,
+          "co2e_g_per_kwh": 159.5,
+          "water_l_per_kwh": 0.42,
+          "renewable_share": 0.772
+        },
+        {
+          "hour": 32,
+          "co2e_g_per_kwh": 171.8,
+          "water_l_per_kwh": 0.438,
+          "renewable_share": 0.755
+        },
+        {
+          "hour": 33,
+          "co2e_g_per_kwh": 183.2,
+          "water_l_per_kwh": 0.455,
+          "renewable_share": 0.738
+        },
+        {
+          "hour": 34,
+          "co2e_g_per_kwh": 193.1,
+          "water_l_per_kwh": 0.469,
+          "renewable_share": 0.724
+        },
+        {
+          "hour": 35,
+          "co2e_g_per_kwh": 200.6,
+          "water_l_per_kwh": 0.481,
+          "renewable_share": 0.713
+        },
+        {
+          "hour": 36,
+          "co2e_g_per_kwh": 205.4,
+          "water_l_per_kwh": 0.488,
+          "renewable_share": 0.707
+        },
+        {
+          "hour": 37,
+          "co2e_g_per_kwh": 207.0,
+          "water_l_per_kwh": 0.49,
+          "renewable_share": 0.704
+        },
+        {
+          "hour": 38,
+          "co2e_g_per_kwh": 205.4,
+          "water_l_per_kwh": 0.488,
+          "renewable_share": 0.707
+        },
+        {
+          "hour": 39,
+          "co2e_g_per_kwh": 200.6,
+          "water_l_per_kwh": 0.481,
+          "renewable_share": 0.713
+        },
+        {
+          "hour": 40,
+          "co2e_g_per_kwh": 193.1,
+          "water_l_per_kwh": 0.469,
+          "renewable_share": 0.724
+        },
+        {
+          "hour": 41,
+          "co2e_g_per_kwh": 183.2,
+          "water_l_per_kwh": 0.455,
+          "renewable_share": 0.738
+        },
+        {
+          "hour": 42,
+          "co2e_g_per_kwh": 171.8,
+          "water_l_per_kwh": 0.438,
+          "renewable_share": 0.755
+        },
+        {
+          "hour": 43,
+          "co2e_g_per_kwh": 159.5,
+          "water_l_per_kwh": 0.42,
+          "renewable_share": 0.772
+        },
+        {
+          "hour": 44,
+          "co2e_g_per_kwh": 147.2,
+          "water_l_per_kwh": 0.402,
+          "renewable_share": 0.79
+        },
+        {
+          "hour": 45,
+          "co2e_g_per_kwh": 135.8,
+          "water_l_per_kwh": 0.385,
+          "renewable_share": 0.806
+        },
+        {
+          "hour": 46,
+          "co2e_g_per_kwh": 125.9,
+          "water_l_per_kwh": 0.371,
+          "renewable_share": 0.82
+        },
+        {
+          "hour": 47,
+          "co2e_g_per_kwh": 118.4,
+          "water_l_per_kwh": 0.359,
+          "renewable_share": 0.831
+        }
+      ]
+    },
+    {
+      "id": "central-eu",
+      "name": "Central Europe",
+      "latitude": 50.1,
+      "longitude": 8.7,
+      "cpu_cores": 24,
+      "gpu_units": 6,
+      "memory_gib": 128,
+      "pue": 1.24,
+      "profiles": [
+        {
+          "hour": 0,
+          "co2e_g_per_kwh": 234.1,
+          "water_l_per_kwh": 0.722,
+          "renewable_share": 0.666
+        },
+        {
+          "hour": 1,
+          "co2e_g_per_kwh": 232.5,
+          "water_l_per_kwh": 0.72,
+          "renewable_share": 0.668
+        },
+        {
+          "hour": 2,
+          "co2e_g_per_kwh": 234.1,
+          "water_l_per_kwh": 0.722,
+          "renewable_share": 0.666
+        },
+        {
+          "hour": 3,
+          "co2e_g_per_kwh": 238.9,
+          "water_l_per_kwh": 0.729,
+          "renewable_share": 0.659
+        },
+        {
+          "hour": 4,
+          "co2e_g_per_kwh": 246.4,
+          "water_l_per_kwh": 0.741,
+          "renewable_share": 0.648
+        },
+        {
+          "hour": 5,
+          "co2e_g_per_kwh": 256.2,
+          "water_l_per_kwh": 0.755,
+          "renewable_share": 0.634
+        },
+        {
+          "hour": 6,
+          "co2e_g_per_kwh": 267.7,
+          "water_l_per_kwh": 0.772,
+          "renewable_share": 0.618
+        },
+        {
+          "hour": 7,
+          "co2e_g_per_kwh": 280.0,
+          "water_l_per_kwh": 0.79,
+          "renewable_share": 0.6
+        },
+        {
+          "hour": 8,
+          "co2e_g_per_kwh": 292.3,
+          "water_l_per_kwh": 0.808,
+          "renewable_share": 0.582
+        },
+        {
+          "hour": 9,
+          "co2e_g_per_kwh": 303.8,
+          "water_l_per_kwh": 0.825,
+          "renewable_share": 0.566
+        },
+        {
+          "hour": 10,
+          "co2e_g_per_kwh": 313.6,
+          "water_l_per_kwh": 0.839,
+          "renewable_share": 0.552
+        },
+        {
+          "hour": 11,
+          "co2e_g_per_kwh": 321.1,
+          "water_l_per_kwh": 0.851,
+          "renewable_share": 0.541
+        },
+        {
+          "hour": 12,
+          "co2e_g_per_kwh": 325.9,
+          "water_l_per_kwh": 0.858,
+          "renewable_share": 0.534
+        },
+        {
+          "hour": 13,
+          "co2e_g_per_kwh": 327.5,
+          "water_l_per_kwh": 0.86,
+          "renewable_share": 0.532
+        },
+        {
+          "hour": 14,
+          "co2e_g_per_kwh": 325.9,
+          "water_l_per_kwh": 0.858,
+          "renewable_share": 0.534
+        },
+        {
+          "hour": 15,
+          "co2e_g_per_kwh": 321.1,
+          "water_l_per_kwh": 0.851,
+          "renewable_share": 0.541
+        },
+        {
+          "hour": 16,
+          "co2e_g_per_kwh": 313.6,
+          "water_l_per_kwh": 0.839,
+          "renewable_share": 0.552
+        },
+        {
+          "hour": 17,
+          "co2e_g_per_kwh": 303.8,
+          "water_l_per_kwh": 0.825,
+          "renewable_share": 0.566
+        },
+        {
+          "hour": 18,
+          "co2e_g_per_kwh": 292.3,
+          "water_l_per_kwh": 0.808,
+          "renewable_share": 0.582
+        },
+        {
+          "hour": 19,
+          "co2e_g_per_kwh": 280.0,
+          "water_l_per_kwh": 0.79,
+          "renewable_share": 0.6
+        },
+        {
+          "hour": 20,
+          "co2e_g_per_kwh": 267.7,
+          "water_l_per_kwh": 0.772,
+          "renewable_share": 0.618
+        },
+        {
+          "hour": 21,
+          "co2e_g_per_kwh": 256.2,
+          "water_l_per_kwh": 0.755,
+          "renewable_share": 0.634
+        },
+        {
+          "hour": 22,
+          "co2e_g_per_kwh": 246.4,
+          "water_l_per_kwh": 0.741,
+          "renewable_share": 0.648
+        },
+        {
+          "hour": 23,
+          "co2e_g_per_kwh": 238.9,
+          "water_l_per_kwh": 0.729,
+          "renewable_share": 0.659
+        },
+        {
+          "hour": 24,
+          "co2e_g_per_kwh": 256.1,
+          "water_l_per_kwh": 0.722,
+          "renewable_share": 0.634
+        },
+        {
+          "hour": 25,
+          "co2e_g_per_kwh": 254.5,
+          "water_l_per_kwh": 0.72,
+          "renewable_share": 0.636
+        },
+        {
+          "hour": 26,
+          "co2e_g_per_kwh": 256.1,
+          "water_l_per_kwh": 0.722,
+          "renewable_share": 0.634
+        },
+        {
+          "hour": 27,
+          "co2e_g_per_kwh": 260.9,
+          "water_l_per_kwh": 0.729,
+          "renewable_share": 0.627
+        },
+        {
+          "hour": 28,
+          "co2e_g_per_kwh": 268.4,
+          "water_l_per_kwh": 0.741,
+          "renewable_share": 0.617
+        },
+        {
+          "hour": 29,
+          "co2e_g_per_kwh": 278.2,
+          "water_l_per_kwh": 0.755,
+          "renewable_share": 0.603
+        },
+        {
+          "hour": 30,
+          "co2e_g_per_kwh": 289.7,
+          "water_l_per_kwh": 0.772,
+          "renewable_share": 0.586
+        },
+        {
+          "hour": 31,
+          "co2e_g_per_kwh": 302.0,
+          "water_l_per_kwh": 0.79,
+          "renewable_share": 0.569
+        },
+        {
+          "hour": 32,
+          "co2e_g_per_kwh": 314.3,
+          "water_l_per_kwh": 0.808,
+          "renewable_share": 0.551
+        },
+        {
+          "hour": 33,
+          "co2e_g_per_kwh": 325.8,
+          "water_l_per_kwh": 0.825,
+          "renewable_share": 0.535
+        },
+        {
+          "hour": 34,
+          "co2e_g_per_kwh": 335.6,
+          "water_l_per_kwh": 0.839,
+          "renewable_share": 0.521
+        },
+        {
+          "hour": 35,
+          "co2e_g_per_kwh": 343.1,
+          "water_l_per_kwh": 0.851,
+          "renewable_share": 0.51
+        },
+        {
+          "hour": 36,
+          "co2e_g_per_kwh": 347.9,
+          "water_l_per_kwh": 0.858,
+          "renewable_share": 0.503
+        },
+        {
+          "hour": 37,
+          "co2e_g_per_kwh": 349.5,
+          "water_l_per_kwh": 0.86,
+          "renewable_share": 0.501
+        },
+        {
+          "hour": 38,
+          "co2e_g_per_kwh": 347.9,
+          "water_l_per_kwh": 0.858,
+          "renewable_share": 0.503
+        },
+        {
+          "hour": 39,
+          "co2e_g_per_kwh": 343.1,
+          "water_l_per_kwh": 0.851,
+          "renewable_share": 0.51
+        },
+        {
+          "hour": 40,
+          "co2e_g_per_kwh": 335.6,
+          "water_l_per_kwh": 0.839,
+          "renewable_share": 0.521
+        },
+        {
+          "hour": 41,
+          "co2e_g_per_kwh": 325.8,
+          "water_l_per_kwh": 0.825,
+          "renewable_share": 0.535
+        },
+        {
+          "hour": 42,
+          "co2e_g_per_kwh": 314.3,
+          "water_l_per_kwh": 0.808,
+          "renewable_share": 0.551
+        },
+        {
+          "hour": 43,
+          "co2e_g_per_kwh": 302.0,
+          "water_l_per_kwh": 0.79,
+          "renewable_share": 0.569
+        },
+        {
+          "hour": 44,
+          "co2e_g_per_kwh": 289.7,
+          "water_l_per_kwh": 0.772,
+          "renewable_share": 0.586
+        },
+        {
+          "hour": 45,
+          "co2e_g_per_kwh": 278.2,
+          "water_l_per_kwh": 0.755,
+          "renewable_share": 0.603
+        },
+        {
+          "hour": 46,
+          "co2e_g_per_kwh": 268.4,
+          "water_l_per_kwh": 0.741,
+          "renewable_share": 0.617
+        },
+        {
+          "hour": 47,
+          "co2e_g_per_kwh": 260.9,
+          "water_l_per_kwh": 0.729,
+          "renewable_share": 0.627
+        }
+      ]
+    },
+    {
+      "id": "us-east",
+      "name": "US East",
+      "latitude": 37.5,
+      "longitude": -78.4,
+      "cpu_cores": 24,
+      "gpu_units": 6,
+      "memory_gib": 128,
+      "pue": 1.31,
+      "profiles": [
+        {
+          "hour": 0,
+          "co2e_g_per_kwh": 369.1,
+          "water_l_per_kwh": 1.052,
+          "renewable_share": 0.473
+        },
+        {
+          "hour": 1,
+          "co2e_g_per_kwh": 367.5,
+          "water_l_per_kwh": 1.05,
+          "renewable_share": 0.475
+        },
+        {
+          "hour": 2,
+          "co2e_g_per_kwh": 369.1,
+          "water_l_per_kwh": 1.052,
+          "renewable_share": 0.473
+        },
+        {
+          "hour": 3,
+          "co2e_g_per_kwh": 373.9,
+          "water_l_per_kwh": 1.059,
+          "renewable_share": 0.466
+        },
+        {
+          "hour": 4,
+          "co2e_g_per_kwh": 381.4,
+          "water_l_per_kwh": 1.071,
+          "renewable_share": 0.455
+        },
+        {
+          "hour": 5,
+          "co2e_g_per_kwh": 391.2,
+          "water_l_per_kwh": 1.085,
+          "renewable_share": 0.441
+        },
+        {
+          "hour": 6,
+          "co2e_g_per_kwh": 402.7,
+          "water_l_per_kwh": 1.102,
+          "renewable_share": 0.425
+        },
+        {
+          "hour": 7,
+          "co2e_g_per_kwh": 415.0,
+          "water_l_per_kwh": 1.12,
+          "renewable_share": 0.407
+        },
+        {
+          "hour": 8,
+          "co2e_g_per_kwh": 427.3,
+          "water_l_per_kwh": 1.138,
+          "renewable_share": 0.39
+        },
+        {
+          "hour": 9,
+          "co2e_g_per_kwh": 438.8,
+          "water_l_per_kwh": 1.155,
+          "renewable_share": 0.373
+        },
+        {
+          "hour": 10,
+          "co2e_g_per_kwh": 448.6,
+          "water_l_per_kwh": 1.169,
+          "renewable_share": 0.359
+        },
+        {
+          "hour": 11,
+          "co2e_g_per_kwh": 456.1,
+          "water_l_per_kwh": 1.181,
+          "renewable_share": 0.348
+        },
+        {
+          "hour": 12,
+          "co2e_g_per_kwh": 460.9,
+          "water_l_per_kwh": 1.188,
+          "renewable_share": 0.342
+        },
+        {
+          "hour": 13,
+          "co2e_g_per_kwh": 462.5,
+          "water_l_per_kwh": 1.19,
+          "renewable_share": 0.339
+        },
+        {
+          "hour": 14,
+          "co2e_g_per_kwh": 460.9,
+          "water_l_per_kwh": 1.188,
+          "renewable_share": 0.342
+        },
+        {
+          "hour": 15,
+          "co2e_g_per_kwh": 456.1,
+          "water_l_per_kwh": 1.181,
+          "renewable_share": 0.348
+        },
+        {
+          "hour": 16,
+          "co2e_g_per_kwh": 448.6,
+          "water_l_per_kwh": 1.169,
+          "renewable_share": 0.359
+        },
+        {
+          "hour": 17,
+          "co2e_g_per_kwh": 438.8,
+          "water_l_per_kwh": 1.155,
+          "renewable_share": 0.373
+        },
+        {
+          "hour": 18,
+          "co2e_g_per_kwh": 427.3,
+          "water_l_per_kwh": 1.138,
+          "renewable_share": 0.39
+        },
+        {
+          "hour": 19,
+          "co2e_g_per_kwh": 415.0,
+          "water_l_per_kwh": 1.12,
+          "renewable_share": 0.407
+        },
+        {
+          "hour": 20,
+          "co2e_g_per_kwh": 402.7,
+          "water_l_per_kwh": 1.102,
+          "renewable_share": 0.425
+        },
+        {
+          "hour": 21,
+          "co2e_g_per_kwh": 391.2,
+          "water_l_per_kwh": 1.085,
+          "renewable_share": 0.441
+        },
+        {
+          "hour": 22,
+          "co2e_g_per_kwh": 381.4,
+          "water_l_per_kwh": 1.071,
+          "renewable_share": 0.455
+        },
+        {
+          "hour": 23,
+          "co2e_g_per_kwh": 373.9,
+          "water_l_per_kwh": 1.059,
+          "renewable_share": 0.466
+        },
+        {
+          "hour": 24,
+          "co2e_g_per_kwh": 391.1,
+          "water_l_per_kwh": 1.052,
+          "renewable_share": 0.441
+        },
+        {
+          "hour": 25,
+          "co2e_g_per_kwh": 389.5,
+          "water_l_per_kwh": 1.05,
+          "renewable_share": 0.444
+        },
+        {
+          "hour": 26,
+          "co2e_g_per_kwh": 391.1,
+          "water_l_per_kwh": 1.052,
+          "renewable_share": 0.441
+        },
+        {
+          "hour": 27,
+          "co2e_g_per_kwh": 395.9,
+          "water_l_per_kwh": 1.059,
+          "renewable_share": 0.434
+        },
+        {
+          "hour": 28,
+          "co2e_g_per_kwh": 403.4,
+          "water_l_per_kwh": 1.071,
+          "renewable_share": 0.424
+        },
+        {
+          "hour": 29,
+          "co2e_g_per_kwh": 413.2,
+          "water_l_per_kwh": 1.085,
+          "renewable_share": 0.41
+        },
+        {
+          "hour": 30,
+          "co2e_g_per_kwh": 424.7,
+          "water_l_per_kwh": 1.102,
+          "renewable_share": 0.393
+        },
+        {
+          "hour": 31,
+          "co2e_g_per_kwh": 437.0,
+          "water_l_per_kwh": 1.12,
+          "renewable_share": 0.376
+        },
+        {
+          "hour": 32,
+          "co2e_g_per_kwh": 449.3,
+          "water_l_per_kwh": 1.138,
+          "renewable_share": 0.358
+        },
+        {
+          "hour": 33,
+          "co2e_g_per_kwh": 460.8,
+          "water_l_per_kwh": 1.155,
+          "renewable_share": 0.342
+        },
+        {
+          "hour": 34,
+          "co2e_g_per_kwh": 470.6,
+          "water_l_per_kwh": 1.169,
+          "renewable_share": 0.328
+        },
+        {
+          "hour": 35,
+          "co2e_g_per_kwh": 478.1,
+          "water_l_per_kwh": 1.181,
+          "renewable_share": 0.317
+        },
+        {
+          "hour": 36,
+          "co2e_g_per_kwh": 482.9,
+          "water_l_per_kwh": 1.188,
+          "renewable_share": 0.31
+        },
+        {
+          "hour": 37,
+          "co2e_g_per_kwh": 484.5,
+          "water_l_per_kwh": 1.19,
+          "renewable_share": 0.308
+        },
+        {
+          "hour": 38,
+          "co2e_g_per_kwh": 482.9,
+          "water_l_per_kwh": 1.188,
+          "renewable_share": 0.31
+        },
+        {
+          "hour": 39,
+          "co2e_g_per_kwh": 478.1,
+          "water_l_per_kwh": 1.181,
+          "renewable_share": 0.317
+        },
+        {
+          "hour": 40,
+          "co2e_g_per_kwh": 470.6,
+          "water_l_per_kwh": 1.169,
+          "renewable_share": 0.328
+        },
+        {
+          "hour": 41,
+          "co2e_g_per_kwh": 460.8,
+          "water_l_per_kwh": 1.155,
+          "renewable_share": 0.342
+        },
+        {
+          "hour": 42,
+          "co2e_g_per_kwh": 449.3,
+          "water_l_per_kwh": 1.138,
+          "renewable_share": 0.358
+        },
+        {
+          "hour": 43,
+          "co2e_g_per_kwh": 437.0,
+          "water_l_per_kwh": 1.12,
+          "renewable_share": 0.376
+        },
+        {
+          "hour": 44,
+          "co2e_g_per_kwh": 424.7,
+          "water_l_per_kwh": 1.102,
+          "renewable_share": 0.393
+        },
+        {
+          "hour": 45,
+          "co2e_g_per_kwh": 413.2,
+          "water_l_per_kwh": 1.085,
+          "renewable_share": 0.41
+        },
+        {
+          "hour": 46,
+          "co2e_g_per_kwh": 403.4,
+          "water_l_per_kwh": 1.071,
+          "renewable_share": 0.424
+        },
+        {
+          "hour": 47,
+          "co2e_g_per_kwh": 395.9,
+          "water_l_per_kwh": 1.059,
+          "renewable_share": 0.434
+        }
+      ]
+    },
+    {
+      "id": "east-asia",
+      "name": "East Asia",
+      "latitude": 35.7,
+      "longitude": 139.7,
+      "cpu_cores": 20,
+      "gpu_units": 4,
+      "memory_gib": 96,
+      "pue": 1.29,
+      "profiles": [
+        {
+          "hour": 0,
+          "co2e_g_per_kwh": 372.1,
+          "water_l_per_kwh": 0.862,
+          "renewable_share": 0.468
+        },
+        {
+          "hour": 1,
+          "co2e_g_per_kwh": 369.0,
+          "water_l_per_kwh": 0.86,
+          "renewable_share": 0.473
+        },
+        {
+          "hour": 2,
+          "co2e_g_per_kwh": 372.1,
+          "water_l_per_kwh": 0.862,
+          "renewable_share": 0.468
+        },
+        {
+          "hour": 3,
+          "co2e_g_per_kwh": 381.1,
+          "water_l_per_kwh": 0.869,
+          "renewable_share": 0.456
+        },
+        {
+          "hour": 4,
+          "co2e_g_per_kwh": 395.4,
+          "water_l_per_kwh": 0.881,
+          "renewable_share": 0.435
+        },
+        {
+          "hour": 5,
+          "co2e_g_per_kwh": 414.0,
+          "water_l_per_kwh": 0.895,
+          "renewable_share": 0.409
+        },
+        {
+          "hour": 6,
+          "co2e_g_per_kwh": 435.7,
+          "water_l_per_kwh": 0.912,
+          "renewable_share": 0.378
+        },
+        {
+          "hour": 7,
+          "co2e_g_per_kwh": 459.0,
+          "water_l_per_kwh": 0.93,
+          "renewable_share": 0.344
+        },
+        {
+          "hour": 8,
+          "co2e_g_per_kwh": 482.3,
+          "water_l_per_kwh": 0.948,
+          "renewable_share": 0.311
+        },
+        {
+          "hour": 9,
+          "co2e_g_per_kwh": 504.0,
+          "water_l_per_kwh": 0.965,
+          "renewable_share": 0.28
+        },
+        {
+          "hour": 10,
+          "co2e_g_per_kwh": 522.6,
+          "water_l_per_kwh": 0.979,
+          "renewable_share": 0.253
+        },
+        {
+          "hour": 11,
+          "co2e_g_per_kwh": 536.9,
+          "water_l_per_kwh": 0.991,
+          "renewable_share": 0.233
+        },
+        {
+          "hour": 12,
+          "co2e_g_per_kwh": 545.9,
+          "water_l_per_kwh": 0.998,
+          "renewable_share": 0.22
+        },
+        {
+          "hour": 13,
+          "co2e_g_per_kwh": 549.0,
+          "water_l_per_kwh": 1.0,
+          "renewable_share": 0.216
+        },
+        {
+          "hour": 14,
+          "co2e_g_per_kwh": 545.9,
+          "water_l_per_kwh": 0.998,
+          "renewable_share": 0.22
+        },
+        {
+          "hour": 15,
+          "co2e_g_per_kwh": 536.9,
+          "water_l_per_kwh": 0.991,
+          "renewable_share": 0.233
+        },
+        {
+          "hour": 16,
+          "co2e_g_per_kwh": 522.6,
+          "water_l_per_kwh": 0.979,
+          "renewable_share": 0.253
+        },
+        {
+          "hour": 17,
+          "co2e_g_per_kwh": 504.0,
+          "water_l_per_kwh": 0.965,
+          "renewable_share": 0.28
+        },
+        {
+          "hour": 18,
+          "co2e_g_per_kwh": 482.3,
+          "water_l_per_kwh": 0.948,
+          "renewable_share": 0.311
+        },
+        {
+          "hour": 19,
+          "co2e_g_per_kwh": 459.0,
+          "water_l_per_kwh": 0.93,
+          "renewable_share": 0.344
+        },
+        {
+          "hour": 20,
+          "co2e_g_per_kwh": 435.7,
+          "water_l_per_kwh": 0.912,
+          "renewable_share": 0.378
+        },
+        {
+          "hour": 21,
+          "co2e_g_per_kwh": 414.0,
+          "water_l_per_kwh": 0.895,
+          "renewable_share": 0.409
+        },
+        {
+          "hour": 22,
+          "co2e_g_per_kwh": 395.4,
+          "water_l_per_kwh": 0.881,
+          "renewable_share": 0.435
+        },
+        {
+          "hour": 23,
+          "co2e_g_per_kwh": 381.1,
+          "water_l_per_kwh": 0.869,
+          "renewable_share": 0.456
+        },
+        {
+          "hour": 24,
+          "co2e_g_per_kwh": 394.1,
+          "water_l_per_kwh": 0.862,
+          "renewable_share": 0.437
+        },
+        {
+          "hour": 25,
+          "co2e_g_per_kwh": 391.0,
+          "water_l_per_kwh": 0.86,
+          "renewable_share": 0.441
+        },
+        {
+          "hour": 26,
+          "co2e_g_per_kwh": 394.1,
+          "water_l_per_kwh": 0.862,
+          "renewable_share": 0.437
+        },
+        {
+          "hour": 27,
+          "co2e_g_per_kwh": 403.1,
+          "water_l_per_kwh": 0.869,
+          "renewable_share": 0.424
+        },
+        {
+          "hour": 28,
+          "co2e_g_per_kwh": 417.4,
+          "water_l_per_kwh": 0.881,
+          "renewable_share": 0.404
+        },
+        {
+          "hour": 29,
+          "co2e_g_per_kwh": 436.0,
+          "water_l_per_kwh": 0.895,
+          "renewable_share": 0.377
+        },
+        {
+          "hour": 30,
+          "co2e_g_per_kwh": 457.7,
+          "water_l_per_kwh": 0.912,
+          "renewable_share": 0.346
+        },
+        {
+          "hour": 31,
+          "co2e_g_per_kwh": 481.0,
+          "water_l_per_kwh": 0.93,
+          "renewable_share": 0.313
+        },
+        {
+          "hour": 32,
+          "co2e_g_per_kwh": 504.3,
+          "water_l_per_kwh": 0.948,
+          "renewable_share": 0.28
+        },
+        {
+          "hour": 33,
+          "co2e_g_per_kwh": 526.0,
+          "water_l_per_kwh": 0.965,
+          "renewable_share": 0.249
+        },
+        {
+          "hour": 34,
+          "co2e_g_per_kwh": 544.6,
+          "water_l_per_kwh": 0.979,
+          "renewable_share": 0.222
+        },
+        {
+          "hour": 35,
+          "co2e_g_per_kwh": 558.9,
+          "water_l_per_kwh": 0.991,
+          "renewable_share": 0.202
+        },
+        {
+          "hour": 36,
+          "co2e_g_per_kwh": 567.9,
+          "water_l_per_kwh": 0.998,
+          "renewable_share": 0.189
+        },
+        {
+          "hour": 37,
+          "co2e_g_per_kwh": 571.0,
+          "water_l_per_kwh": 1.0,
+          "renewable_share": 0.184
+        },
+        {
+          "hour": 38,
+          "co2e_g_per_kwh": 567.9,
+          "water_l_per_kwh": 0.998,
+          "renewable_share": 0.189
+        },
+        {
+          "hour": 39,
+          "co2e_g_per_kwh": 558.9,
+          "water_l_per_kwh": 0.991,
+          "renewable_share": 0.202
+        },
+        {
+          "hour": 40,
+          "co2e_g_per_kwh": 544.6,
+          "water_l_per_kwh": 0.979,
+          "renewable_share": 0.222
+        },
+        {
+          "hour": 41,
+          "co2e_g_per_kwh": 526.0,
+          "water_l_per_kwh": 0.965,
+          "renewable_share": 0.249
+        },
+        {
+          "hour": 42,
+          "co2e_g_per_kwh": 504.3,
+          "water_l_per_kwh": 0.948,
+          "renewable_share": 0.28
+        },
+        {
+          "hour": 43,
+          "co2e_g_per_kwh": 481.0,
+          "water_l_per_kwh": 0.93,
+          "renewable_share": 0.313
+        },
+        {
+          "hour": 44,
+          "co2e_g_per_kwh": 457.7,
+          "water_l_per_kwh": 0.912,
+          "renewable_share": 0.346
+        },
+        {
+          "hour": 45,
+          "co2e_g_per_kwh": 436.0,
+          "water_l_per_kwh": 0.895,
+          "renewable_share": 0.377
+        },
+        {
+          "hour": 46,
+          "co2e_g_per_kwh": 417.4,
+          "water_l_per_kwh": 0.881,
+          "renewable_share": 0.404
+        },
+        {
+          "hour": 47,
+          "co2e_g_per_kwh": 403.1,
+          "water_l_per_kwh": 0.869,
+          "renewable_share": 0.424
+        }
+      ]
+    }
+  ],
+  "workloads": [
+    {
+      "id": "job-001",
+      "name": "Embedding refresh",
+      "cpu_cores": 4,
+      "gpu_units": 0,
+      "memory_gib": 16,
+      "duration_hours": 2,
+      "release_hour": 0,
+      "deadline_hour": 7,
+      "energy_kwh_per_hour": 0.72,
+      "allowed_regions": [
+        "nordic-west",
+        "central-eu",
+        "us-east",
+        "east-asia"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "job-002",
+      "name": "Vector index compaction",
+      "cpu_cores": 6,
+      "gpu_units": 0,
+      "memory_gib": 24,
+      "duration_hours": 3,
+      "release_hour": 3,
+      "deadline_hour": 16,
+      "energy_kwh_per_hour": 0.87,
+      "allowed_regions": [
+        "nordic-west",
+        "central-eu",
+        "us-east",
+        "east-asia"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "job-003",
+      "name": "Model evaluation batch",
+      "cpu_cores": 8,
+      "gpu_units": 1,
+      "memory_gib": 32,
+      "duration_hours": 4,
+      "release_hour": 6,
+      "deadline_hour": 24,
+      "energy_kwh_per_hour": 2.67,
+      "allowed_regions": [
+        "nordic-west",
+        "central-eu",
+        "us-east",
+        "east-asia"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "job-004",
+      "name": "Image feature extraction",
+      "cpu_cores": 4,
+      "gpu_units": 1,
+      "memory_gib": 16,
+      "duration_hours": 5,
+      "release_hour": 9,
+      "deadline_hour": 32,
+      "energy_kwh_per_hour": 2.37,
+      "allowed_regions": [
+        "nordic-west",
+        "central-eu",
+        "us-east",
+        "east-asia"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "job-005",
+      "name": "Nightly analytics rollup",
+      "cpu_cores": 10,
+      "gpu_units": 0,
+      "memory_gib": 40,
+      "duration_hours": 2,
+      "release_hour": 12,
+      "deadline_hour": 19,
+      "energy_kwh_per_hour": 1.17,
+      "allowed_regions": [
+        "nordic-west",
+        "central-eu",
+        "us-east",
+        "east-asia"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "job-006",
+      "name": "Search relevance sweep",
+      "cpu_cores": 6,
+      "gpu_units": 0,
+      "memory_gib": 24,
+      "duration_hours": 3,
+      "release_hour": 15,
+      "deadline_hour": 28,
+      "energy_kwh_per_hour": 0.87,
+      "allowed_regions": [
+        "nordic-west",
+        "central-eu",
+        "us-east",
+        "east-asia"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "job-007",
+      "name": "Video transcoding batch",
+      "cpu_cores": 8,
+      "gpu_units": 0,
+      "memory_gib": 32,
+      "duration_hours": 6,
+      "release_hour": 1,
+      "deadline_hour": 21,
+      "energy_kwh_per_hour": 1.02,
+      "allowed_regions": [
+        "nordic-west",
+        "central-eu",
+        "us-east",
+        "east-asia"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "job-008",
+      "name": "Fine-tune checkpoint",
+      "cpu_cores": 12,
+      "gpu_units": 1,
+      "memory_gib": 48,
+      "duration_hours": 4,
+      "release_hour": 4,
+      "deadline_hour": 26,
+      "energy_kwh_per_hour": 2.97,
+      "allowed_regions": [
+        "us-east",
+        "east-asia"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "job-009",
+      "name": "Warehouse materialization",
+      "cpu_cores": 8,
+      "gpu_units": 0,
+      "memory_gib": 32,
+      "duration_hours": 3,
+      "release_hour": 7,
+      "deadline_hour": 15,
+      "energy_kwh_per_hour": 1.02,
+      "allowed_regions": [
+        "nordic-west",
+        "central-eu",
+        "us-east",
+        "east-asia"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "job-010",
+      "name": "Recommendation retrain",
+      "cpu_cores": 10,
+      "gpu_units": 1,
+      "memory_gib": 40,
+      "duration_hours": 5,
+      "release_hour": 10,
+      "deadline_hour": 25,
+      "energy_kwh_per_hour": 2.82,
+      "allowed_regions": [
+        "nordic-west",
+        "central-eu",
+        "us-east",
+        "east-asia"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "job-011",
+      "name": "Archive re-encoding",
+      "cpu_cores": 4,
+      "gpu_units": 0,
+      "memory_gib": 16,
+      "duration_hours": 2,
+      "release_hour": 13,
+      "deadline_hour": 29,
+      "energy_kwh_per_hour": 0.72,
+      "allowed_regions": [
+        "nordic-west",
+        "central-eu",
+        "us-east",
+        "east-asia"
+      ],
+      "priority": 1
+    },
+    {
+      "id": "job-012",
+      "name": "Fraud model scoring",
+      "cpu_cores": 6,
+      "gpu_units": 0,
+      "memory_gib": 24,
+      "duration_hours": 4,
+      "release_hour": 16,
+      "deadline_hour": 38,
+      "energy_kwh_per_hour": 0.87,
+      "allowed_regions": [
+        "nordic-west",
+        "central-eu",
+        "us-east",
+        "east-asia"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "job-013",
+      "name": "GPU inference replay",
+      "cpu_cores": 8,
+      "gpu_units": 1,
+      "memory_gib": 32,
+      "duration_hours": 3,
+      "release_hour": 2,
+      "deadline_hour": 10,
+      "energy_kwh_per_hour": 2.67,
+      "allowed_regions": [
+        "us-east",
+        "east-asia"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "job-014",
+      "name": "Customer graph rebuild",
+      "cpu_cores": 12,
+      "gpu_units": 0,
+      "memory_gib": 48,
+      "duration_hours": 6,
+      "release_hour": 5,
+      "deadline_hour": 21,
+      "energy_kwh_per_hour": 1.32,
+      "allowed_regions": [
+        "nordic-west",
+        "central-eu",
+        "us-east",
+        "east-asia"
+      ],
+      "priority": 3
+    }
+  ]
+}
